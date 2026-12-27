@@ -1,0 +1,11 @@
+# Compiled programs and intermediate objects
+*.exe
+*.out
+*.o
+
+# Local account and financial records
+users.csv
+user_*_transactions.csv
+user_*_budget.csv
+user_*_savings.csv
+*.tmp
