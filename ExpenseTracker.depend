@@ -1,0 +1,70 @@
+# depslib dependency file v1.0
+1798541705 source:c:\users\joseph\downloads\expensetracker\expensetracker\account.c
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	"account.h"
+	"storage.h"
+	"utils.h"
+
+1798464719 c:\users\joseph\downloads\expensetracker\expensetracker\account.h
+	"types.h"
+
+1798583336 c:\users\joseph\downloads\expensetracker\expensetracker\types.h
+
+1798464719 c:\users\joseph\downloads\expensetracker\expensetracker\storage.h
+	"types.h"
+
+1798464719 c:\users\joseph\downloads\expensetracker\expensetracker\utils.h
+	"types.h"
+
+1798543400 source:c:\users\joseph\downloads\expensetracker\expensetracker\budget.c
+	<stdio.h>
+	<string.h>
+	"budget.h"
+	"utils.h"
+
+1798464719 c:\users\joseph\downloads\expensetracker\expensetracker\budget.h
+	"types.h"
+
+1798584057 source:c:\users\joseph\downloads\expensetracker\expensetracker\main.c
+	<stdio.h>
+	"types.h"
+	"account.h"
+	"transaction.h"
+	"budget.h"
+	"report.h"
+	"storage.h"
+	"utils.h"
+
+1798464719 c:\users\joseph\downloads\expensetracker\expensetracker\transaction.h
+	"types.h"
+
+1798583882 c:\users\joseph\downloads\expensetracker\expensetracker\report.h
+	"types.h"
+
+1798655207 source:c:\users\joseph\downloads\expensetracker\expensetracker\report.c
+	<stdio.h>
+	"report.h"
+	"transaction.h"
+	"utils.h"
+
+1798552256 source:c:\users\joseph\downloads\expensetracker\expensetracker\storage.c
+	<stdio.h>
+	"storage.h"
+
+1798570067 source:c:\users\joseph\downloads\expensetracker\expensetracker\transaction.c
+	<stdio.h>
+	"transaction.h"
+	"budget.h"
+	"utils.h"
+
+1798573192 source:c:\users\joseph\downloads\expensetracker\expensetracker\utils.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<windows.h>
+	<unistd.h>
+	"utils.h"
+
